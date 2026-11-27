@@ -1,0 +1,25 @@
+THIEP CUOI PHAM QUANG NAM & NGUYEN THI THANH HIEN
+
+1) XEM THU TREN MAY TINH
+- Giai nen file ZIP.
+- Mo thu muc nam_hien_wedding_site.
+- Mo file index.html bang Chrome/Edge.
+- Cac anh nam trong thu muc assets, khong tach rieng file index.html khoi thu muc assets.
+
+2) DUA WEBSITE LEN INTERNET (MIEN PHI VOI NETLIFY)
+- Dang nhap/tao tai khoan Netlify.
+- Chon Add new site -> Deploy manually (hoac Netlify Drop).
+- Keo ca thu muc nam_hien_wedding_site len trang deploy.
+- Netlify tao mot duong link website de gui qua Zalo.
+- De doi ten link, vao Site configuration -> Change site name.
+
+3) CAC CHUC NANG
+- Menu neo den cac muc, bo dem dem nguoc, album bam phong to, goi dien, Google Maps, sao chep STK.
+- Hai bieu mau RSVP va loi chuc da danh dau Netlify Forms; phan hoi se duoc luu trong Netlify sau khi deploy.
+- Album giu dang luoi nhu ban dau; vien anh dang duoc chon chuyen moi 3 giay. Bam anh de xem phong to; khi mo phong to, tu dong chuyen tam dung.
+- Website thu phat nhac nen khi mo trang. Trinh duyet co the chan tu phat co am thanh; khi do bam nut Nhac nen (hoac "Cham de bat nhac") de bat.
+- File nhac nen hien tai: assets/MV LYRICS Cưới Nhau Đi Yes I Do Bùi Anh Tuấn ft Hiền Hồ.mp3.
+
+4) KIEM TRA TRUOC KHI CONG KHAI
+- Xac nhan lai ngay, gio, dia chi, ten va thong tin tai khoan.
+- Can nhac viec cong khai so tai khoan va so dien thoai vi khach co duong link co the xem.
